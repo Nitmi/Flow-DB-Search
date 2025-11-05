@@ -1,0 +1,13 @@
+{
+  "$schema": "https://www.flowlauncher.com/schemas/plugin.schema.json",
+  "ID": "72d6c5e05da14199a585ccde5c7eabbb",
+  "ActionKeywords": ["db"],
+  "Name": "Flow DB Search",
+  "Description": "Search database entries from Flow Launcher",
+  "Author": "Nitmi",
+  "Version": "1.0.0",
+  "Language": "javascript",
+  "Website": "https://github.com/Nitmi/Flow.Launcher.Plugin.DBSearch",
+  "ExecuteFileName": "main.js",
+  "IcoPath": "dbsearch.png"
+}
